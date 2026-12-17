@@ -2,15 +2,15 @@
 
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
-    <TargetFramework>net8.0-windows</TargetFramework>
-    <RootNamespace>_536720_AkhnafFawzanYogatrisna_ResponsiJuniorProject</RootNamespace>
+	  <TargetFramework>net10.0-windows</TargetFramework>
+	  <RootNamespace>_536720_AkhnafFawzanYogatrisna_ResponsiJuniorProject</RootNamespace>
     <Nullable>enable</Nullable>
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Npgsql" Version="8.0.0" />
+    <PackageReference Include="Npgsql" Version="11.0.0" />
   </ItemGroup>
 
 </Project>
