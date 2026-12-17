@@ -1,288 +1,221 @@
 ﻿namespace _536720_AkhnafFawzanYogatrisna_ResponsiJuniorProject
 {
-    partial class Form1
+    namespace YOUR_NAMESPACE
     {
-        /// <summary>
-        ///  Required designer variable.
-        /// </summary>
-        private System.ComponentModel.IContainer components = null;
-
-        /// <summary>
-        ///  Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
-        protected override void Dispose(bool disposing)
+        partial class Form1
         {
-            if (disposing && (components != null))
+            private System.ComponentModel.IContainer components = null;
+
+            protected override void Dispose(bool disposing)
             {
-                components.Dispose();
+                if (disposing && (components != null)) components.Dispose();
+                base.Dispose(disposing);
             }
-            base.Dispose(disposing);
+
+            private void InitializeComponent()
+            {
+                this.lblLogo = new System.Windows.Forms.Label();
+                this.lblTitle = new System.Windows.Forms.Label();
+                this.lblSubtitle = new System.Windows.Forms.Label();
+                this.lblDevData = new System.Windows.Forms.Label();
+                this.lblNama = new System.Windows.Forms.Label();
+                this.lblProject = new System.Windows.Forms.Label();
+                this.lblStatus = new System.Windows.Forms.Label();
+                this.textBox1 = new System.Windows.Forms.TextBox();
+                this.comboBox1 = new System.Windows.Forms.ComboBox();
+                this.comboBox2 = new System.Windows.Forms.ComboBox();
+                this.lblPerfData = new System.Windows.Forms.Label();
+                this.lblFeatures = new System.Windows.Forms.Label();
+                this.lblBugs = new System.Windows.Forms.Label();
+                this.textBox2 = new System.Windows.Forms.TextBox();
+                this.textBox3 = new System.Windows.Forms.TextBox();
+                this.btn_Insert = new System.Windows.Forms.Button();
+                this.btn_Update = new System.Windows.Forms.Button();
+                this.btn_Delete = new System.Windows.Forms.Button();
+                this.lblList = new System.Windows.Forms.Label();
+                this.dataGridView1 = new System.Windows.Forms.DataGridView();
+                ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
+                this.SuspendLayout();
+
+                this.lblLogo.AutoSize = true;
+                this.lblLogo.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold);
+                this.lblLogo.Location = new System.Drawing.Point(43, 28);
+                this.lblLogo.Name = "lblLogo";
+                this.lblLogo.Text = "LOGO";
+
+                this.lblTitle.AutoSize = true;
+                this.lblTitle.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold);
+                this.lblTitle.Location = new System.Drawing.Point(210, 26);
+                this.lblTitle.Name = "lblTitle";
+                this.lblTitle.Text = "App Title";
+
+                this.lblSubtitle.AutoSize = true;
+                this.lblSubtitle.Font = new System.Drawing.Font("Segoe UI", 7.5F);
+                this.lblSubtitle.Location = new System.Drawing.Point(168, 55);
+                this.lblSubtitle.Name = "lblSubtitle";
+                this.lblSubtitle.Text = "Developer Team Performance Tracker";
+
+                this.lblDevData.AutoSize = true;
+                this.lblDevData.Font = new System.Drawing.Font("Segoe UI", 7.5F, System.Drawing.FontStyle.Bold);
+                this.lblDevData.Location = new System.Drawing.Point(41, 77);
+                this.lblDevData.Name = "lblDevData";
+                this.lblDevData.Text = "DEVELOPER DATA";
+
+                this.lblNama.AutoSize = true;
+                this.lblNama.Font = new System.Drawing.Font("Segoe UI", 7.5F);
+                this.lblNama.Location = new System.Drawing.Point(41, 101);
+                this.lblNama.Name = "lblNama";
+                this.lblNama.Text = "Developer Name";
+
+                this.lblProject.AutoSize = true;
+                this.lblProject.Font = new System.Drawing.Font("Segoe UI", 7.5F);
+                this.lblProject.Location = new System.Drawing.Point(41, 125);
+                this.lblProject.Name = "lblProject";
+                this.lblProject.Text = "Select Project";
+
+                this.lblStatus.AutoSize = true;
+                this.lblStatus.Font = new System.Drawing.Font("Segoe UI", 7.5F);
+                this.lblStatus.Location = new System.Drawing.Point(41, 149);
+                this.lblStatus.Name = "lblStatus";
+                this.lblStatus.Text = "Contract Status";
+
+                this.textBox1.Location = new System.Drawing.Point(134, 96);
+                this.textBox1.Name = "textBox1";
+                this.textBox1.Size = new System.Drawing.Size(146, 23);
+                this.textBox1.TabIndex = 0;
+
+                this.comboBox1.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+                this.comboBox1.Location = new System.Drawing.Point(134, 121);
+                this.comboBox1.Name = "comboBox1";
+                this.comboBox1.Size = new System.Drawing.Size(146, 23);
+                this.comboBox1.TabIndex = 1;
+
+                this.comboBox2.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+                this.comboBox2.Location = new System.Drawing.Point(134, 146);
+                this.comboBox2.Name = "comboBox2";
+                this.comboBox2.Size = new System.Drawing.Size(146, 23);
+                this.comboBox2.TabIndex = 2;
+
+                this.lblPerfData.AutoSize = true;
+                this.lblPerfData.Font = new System.Drawing.Font("Segoe UI", 7.5F, System.Drawing.FontStyle.Bold);
+                this.lblPerfData.Location = new System.Drawing.Point(41, 179);
+                this.lblPerfData.Name = "lblPerfData";
+                this.lblPerfData.Text = "PERFORMANCE DATA";
+
+                this.lblFeatures.AutoSize = true;
+                this.lblFeatures.Font = new System.Drawing.Font("Segoe UI", 7.5F);
+                this.lblFeatures.Location = new System.Drawing.Point(41, 204);
+                this.lblFeatures.Name = "lblFeatures";
+                this.lblFeatures.Text = "Features Done";
+
+                this.lblBugs.AutoSize = true;
+                this.lblBugs.Font = new System.Drawing.Font("Segoe UI", 7.5F);
+                this.lblBugs.Location = new System.Drawing.Point(41, 227);
+                this.lblBugs.Name = "lblBugs";
+                this.lblBugs.Text = "Bug Count";
+
+                this.textBox2.Location = new System.Drawing.Point(134, 200);
+                this.textBox2.Name = "textBox2";
+                this.textBox2.Size = new System.Drawing.Size(146, 23);
+                this.textBox2.TabIndex = 3;
+
+                this.textBox3.Location = new System.Drawing.Point(134, 225);
+                this.textBox3.Name = "textBox3";
+                this.textBox3.Size = new System.Drawing.Size(146, 23);
+                this.textBox3.TabIndex = 4;
+
+                this.btn_Insert.Font = new System.Drawing.Font("Segoe UI", 7.5F);
+                this.btn_Insert.Location = new System.Drawing.Point(99, 264);
+                this.btn_Insert.Name = "btn_Insert";
+                this.btn_Insert.Size = new System.Drawing.Size(58, 23);
+                this.btn_Insert.TabIndex = 5;
+                this.btn_Insert.Text = "INSERT";
+                this.btn_Insert.UseVisualStyleBackColor = true;
+                this.btn_Insert.Click += new System.EventHandler(this.btn_Insert_Click);
+
+                this.btn_Update.Font = new System.Drawing.Font("Segoe UI", 7.5F);
+                this.btn_Update.Location = new System.Drawing.Point(179, 264);
+                this.btn_Update.Name = "btn_Update";
+                this.btn_Update.Size = new System.Drawing.Size(58, 23);
+                this.btn_Update.TabIndex = 6;
+                this.btn_Update.Text = "UPDATE";
+                this.btn_Update.UseVisualStyleBackColor = true;
+                this.btn_Update.Click += new System.EventHandler(this.btn_Update_Click);
+
+                this.btn_Delete.Font = new System.Drawing.Font("Segoe UI", 7.5F);
+                this.btn_Delete.Location = new System.Drawing.Point(260, 264);
+                this.btn_Delete.Name = "btn_Delete";
+                this.btn_Delete.Size = new System.Drawing.Size(58, 23);
+                this.btn_Delete.TabIndex = 7;
+                this.btn_Delete.Text = "DELETE";
+                this.btn_Delete.UseVisualStyleBackColor = true;
+                this.btn_Delete.Click += new System.EventHandler(this.btn_Delete_Click);
+
+                this.lblList.AutoSize = true;
+                this.lblList.Font = new System.Drawing.Font("Segoe UI", 7.5F, System.Drawing.FontStyle.Bold);
+                this.lblList.Location = new System.Drawing.Point(41, 303);
+                this.lblList.Name = "lblList";
+                this.lblList.Text = "TEAM PERFORMANCE LIST";
+
+                this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+                this.dataGridView1.Location = new System.Drawing.Point(39, 323);
+                this.dataGridView1.Name = "dataGridView1";
+                this.dataGridView1.ReadOnly = true;
+                this.dataGridView1.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+                this.dataGridView1.Size = new System.Drawing.Size(333, 118);
+                this.dataGridView1.TabIndex = 8;
+                this.dataGridView1.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridView1_CellClick);
+
+                this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
+                this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+                this.ClientSize = new System.Drawing.Size(411, 455);
+                this.Controls.Add(this.lblLogo);
+                this.Controls.Add(this.lblTitle);
+                this.Controls.Add(this.lblSubtitle);
+                this.Controls.Add(this.lblDevData);
+                this.Controls.Add(this.lblNama);
+                this.Controls.Add(this.lblProject);
+                this.Controls.Add(this.lblStatus);
+                this.Controls.Add(this.textBox1);
+                this.Controls.Add(this.comboBox1);
+                this.Controls.Add(this.comboBox2);
+                this.Controls.Add(this.lblPerfData);
+                this.Controls.Add(this.lblFeatures);
+                this.Controls.Add(this.lblBugs);
+                this.Controls.Add(this.textBox2);
+                this.Controls.Add(this.textBox3);
+                this.Controls.Add(this.btn_Insert);
+                this.Controls.Add(this.btn_Update);
+                this.Controls.Add(this.btn_Delete);
+                this.Controls.Add(this.lblList);
+                this.Controls.Add(this.dataGridView1);
+                this.Name = "Form1";
+                this.Text = "Form1";
+                this.Load += new System.EventHandler(this.Form1_Load);
+                ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
+                this.ResumeLayout(false);
+                this.PerformLayout();
+            }
+
+            private System.Windows.Forms.Label lblLogo;
+            private System.Windows.Forms.Label lblTitle;
+            private System.Windows.Forms.Label lblSubtitle;
+            private System.Windows.Forms.Label lblDevData;
+            private System.Windows.Forms.Label lblNama;
+            private System.Windows.Forms.Label lblProject;
+            private System.Windows.Forms.Label lblStatus;
+            private System.Windows.Forms.TextBox textBox1;
+            private System.Windows.Forms.ComboBox comboBox1;
+            private System.Windows.Forms.ComboBox comboBox2;
+            private System.Windows.Forms.Label lblPerfData;
+            private System.Windows.Forms.Label lblFeatures;
+            private System.Windows.Forms.Label lblBugs;
+            private System.Windows.Forms.TextBox textBox2;
+            private System.Windows.Forms.TextBox textBox3;
+            private System.Windows.Forms.Button btn_Insert;
+            private System.Windows.Forms.Button btn_Update;
+            private System.Windows.Forms.Button btn_Delete;
+            private System.Windows.Forms.Label lblList;
+            private System.Windows.Forms.DataGridView dataGridView1;
         }
-
-        #region Windows Form Designer generated code
-
-        /// <summary>
-        ///  Required method for Designer support - do not modify
-        ///  the contents of this method with the code editor.
-        /// </summary>
-        private void InitializeComponent()
-        {
-            label1 = new Label();
-            label2 = new Label();
-            label3 = new Label();
-            label4 = new Label();
-            label5 = new Label();
-            label6 = new Label();
-            label7 = new Label();
-            label8 = new Label();
-            label9 = new Label();
-            textBox1 = new TextBox();
-            comboBox1 = new ComboBox();
-            comboBox2 = new ComboBox();
-            textBox2 = new TextBox();
-            textBox3 = new TextBox();
-            button1 = new Button();
-            button2 = new Button();
-            button3 = new Button();
-            dataGridView1 = new DataGridView();
-            label10 = new Label();
-            label11 = new Label();
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
-            SuspendLayout();
-            // 
-            // label1
-            // 
-            label1.AutoSize = true;
-            label1.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label1.Location = new Point(266, 40);
-            label1.Name = "label1";
-            label1.Size = new Size(103, 30);
-            label1.TabIndex = 0;
-            label1.Text = "App Title";
-            // 
-            // label2
-            // 
-            label2.AutoSize = true;
-            label2.Location = new Point(214, 79);
-            label2.Name = "label2";
-            label2.Size = new Size(204, 15);
-            label2.TabIndex = 1;
-            label2.Text = "Developer Team Performance Tracker";
-            label2.Click += label2_Click;
-            // 
-            // label3
-            // 
-            label3.AutoSize = true;
-            label3.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label3.Location = new Point(50, 106);
-            label3.Name = "label3";
-            label3.Size = new Size(105, 15);
-            label3.TabIndex = 2;
-            label3.Text = "DEVELOPER DATA";
-            // 
-            // label4
-            // 
-            label4.AutoSize = true;
-            label4.Location = new Point(50, 137);
-            label4.Name = "label4";
-            label4.Size = new Size(95, 15);
-            label4.TabIndex = 3;
-            label4.Text = "Developer Name";
-            // 
-            // label5
-            // 
-            label5.AutoSize = true;
-            label5.Location = new Point(50, 168);
-            label5.Name = "label5";
-            label5.Size = new Size(78, 15);
-            label5.TabIndex = 4;
-            label5.Text = "Select Project";
-            label5.Click += label5_Click;
-            // 
-            // label6
-            // 
-            label6.AutoSize = true;
-            label6.Location = new Point(50, 198);
-            label6.Name = "label6";
-            label6.Size = new Size(88, 15);
-            label6.TabIndex = 5;
-            label6.Text = "Contract Status";
-            // 
-            // label7
-            // 
-            label7.AutoSize = true;
-            label7.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label7.Location = new Point(50, 237);
-            label7.Name = "label7";
-            label7.Size = new Size(125, 15);
-            label7.TabIndex = 6;
-            label7.Text = "PERFORMANCE DATA";
-            // 
-            // label8
-            // 
-            label8.AutoSize = true;
-            label8.Location = new Point(50, 269);
-            label8.Name = "label8";
-            label8.Size = new Size(82, 15);
-            label8.TabIndex = 7;
-            label8.Text = "Features Done";
-            // 
-            // label9
-            // 
-            label9.AutoSize = true;
-            label9.Location = new Point(50, 298);
-            label9.Name = "label9";
-            label9.Size = new Size(64, 15);
-            label9.TabIndex = 8;
-            label9.Text = "Bug Count";
-            // 
-            // textBox1
-            // 
-            textBox1.Location = new Point(171, 131);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(186, 23);
-            textBox1.TabIndex = 9;
-            // 
-            // comboBox1
-            // 
-            comboBox1.FormattingEnabled = true;
-            comboBox1.Location = new Point(171, 165);
-            comboBox1.Name = "comboBox1";
-            comboBox1.Size = new Size(186, 23);
-            comboBox1.TabIndex = 10;
-            // 
-            // comboBox2
-            // 
-            comboBox2.FormattingEnabled = true;
-            comboBox2.Location = new Point(171, 195);
-            comboBox2.Name = "comboBox2";
-            comboBox2.Size = new Size(186, 23);
-            comboBox2.TabIndex = 11;
-            // 
-            // textBox2
-            // 
-            textBox2.Location = new Point(171, 266);
-            textBox2.Name = "textBox2";
-            textBox2.Size = new Size(186, 23);
-            textBox2.TabIndex = 12;
-            // 
-            // textBox3
-            // 
-            textBox3.Location = new Point(171, 298);
-            textBox3.Name = "textBox3";
-            textBox3.Size = new Size(186, 23);
-            textBox3.TabIndex = 13;
-            // 
-            // button1
-            // 
-            button1.Location = new Point(126, 348);
-            button1.Name = "button1";
-            button1.Size = new Size(75, 23);
-            button1.TabIndex = 14;
-            button1.Text = "INSERT";
-            button1.UseVisualStyleBackColor = true;
-            // 
-            // button2
-            // 
-            button2.Location = new Point(228, 348);
-            button2.Name = "button2";
-            button2.Size = new Size(75, 23);
-            button2.TabIndex = 15;
-            button2.Text = "UPDATE";
-            button2.UseVisualStyleBackColor = true;
-            // 
-            // button3
-            // 
-            button3.Location = new Point(331, 348);
-            button3.Name = "button3";
-            button3.Size = new Size(75, 23);
-            button3.TabIndex = 16;
-            button3.Text = "DELETE";
-            button3.UseVisualStyleBackColor = true;
-            // 
-            // dataGridView1
-            // 
-            dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView1.Location = new Point(50, 424);
-            dataGridView1.Name = "dataGridView1";
-            dataGridView1.Size = new Size(423, 150);
-            dataGridView1.TabIndex = 17;
-            // 
-            // label10
-            // 
-            label10.AutoSize = true;
-            label10.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label10.Location = new Point(50, 396);
-            label10.Name = "label10";
-            label10.Size = new Size(154, 15);
-            label10.TabIndex = 18;
-            label10.Text = "TEAM PERFORMANCE LIST";
-            // 
-            // label11
-            // 
-            label11.AutoSize = true;
-            label11.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label11.Location = new Point(50, 40);
-            label11.Name = "label11";
-            label11.Size = new Size(70, 30);
-            label11.TabIndex = 19;
-            label11.Text = "LOGO";
-            // 
-            // Form1
-            // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
-            AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(532, 586);
-            Controls.Add(label11);
-            Controls.Add(label10);
-            Controls.Add(dataGridView1);
-            Controls.Add(button3);
-            Controls.Add(button2);
-            Controls.Add(button1);
-            Controls.Add(textBox3);
-            Controls.Add(textBox2);
-            Controls.Add(comboBox2);
-            Controls.Add(comboBox1);
-            Controls.Add(textBox1);
-            Controls.Add(label9);
-            Controls.Add(label8);
-            Controls.Add(label7);
-            Controls.Add(label6);
-            Controls.Add(label5);
-            Controls.Add(label4);
-            Controls.Add(label3);
-            Controls.Add(label2);
-            Controls.Add(label1);
-            Name = "Form1";
-            Text = "Form1";
-            Load += Form1_Load;
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
-            ResumeLayout(false);
-            PerformLayout();
-        }
-
-        #endregion
-
-        private Label label1;
-        private Label label2;
-        private Label label3;
-        private Label label4;
-        private Label label5;
-        private Label label6;
-        private Label label7;
-        private Label label8;
-        private Label label9;
-        private TextBox textBox1;
-        private ComboBox comboBox1;
-        private ComboBox comboBox2;
-        private TextBox textBox2;
-        private TextBox textBox3;
-        private Button button1;
-        private Button button2;
-        private Button button3;
-        private DataGridView dataGridView1;
-        private Label label10;
-        private Label label11;
     }
-}
