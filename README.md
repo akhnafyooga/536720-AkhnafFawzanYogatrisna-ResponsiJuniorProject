@@ -2,6 +2,7 @@
 * Name: Akhnaf Fawzan Yogatrisna
 * Student ID: 24/536720/TK/59561
 * Room: Laboratorium Dasar 3
+* Contributors: gabrielsfz-LabPC; akhnafyooga-Laptop;
 
 **Company Developer Team Performance Tracker**
 
